@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Universo Mágico | 9 Meses</title>
+    <!-- Fuentes elegantes de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Contenedor del fondo animado (Estrellas y luces) -->
+    <div id="universe-background"></div>
+    <div id="floating-elements"></div> <!-- Corazones y destellos flotantes -->
+
+    <!-- Pantalla de Inicio (El corazón interactivo) -->
+    <section class="screen" id="home-screen">
+        <div class="content-wrapper">
+            <h1 class="main-title">9 Meses a tu lado</h1>
+            <p class="subtitle">Mi universo entero eres tú</p>
+            
+            <div class="heart-wrapper" id="open-button">
+                <div class="glowing-heart"></div>
+                <span class="heart-text">Ábreme</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pantalla de la Carta (Oculta al inicio) -->
+    <section class="screen hidden" id="letter-screen">
+        <div class="glass-card">
+            <div class="card-border">
+                <h2 class="letter-title">Mi Amor Hermoso,</h2>
+                <div class="letter-body">
+                    <p>Estos nueve meses han sido el viaje más increíble de mi vida. Cada día que paso a tu lado, mi mundo se llena de colores, luces y una paz infinita que solo tú sabes darme.</p>
+                    <p>Eres mi estrella más brillante en este inmenso universo. Gracias por tu ternura, tu paciencia y por enseñarme lo hermoso que es amar de verdad.</p>
+                    <p class="signature">Te amo hoy, mañana y siempre.</p>
+                </div>
+                
+                <!-- Sección para la fotografía YA CORREGIDA -->
+                <div class="photo-frame">
+                    <div class="photo-inner">
+                        <img src="img/unnamed.jpg" alt="Nuestro recuerdo especial">
+                    </div>
+                </div>
+
+                <button class="btn-back" id="close-button">Volver a nuestro universo</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
